@@ -1,0 +1,9 @@
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+.btn {
+  font-size: 1.1em;
+  border-radius: 10px;
+}
